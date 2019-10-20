@@ -47,7 +47,7 @@ Forkしたknowledgeは、`cmk/v1-dev`ブランチで開発します。
 knowledgeは、GitHubを利用して開発します。
 
 * knowledgeを修正する場合はissueを起票して修正してください。
-    * 修正する場合は、
+    * 修正する場合は、コミットメッセージでissueに紐づけて下さい。
 
 ## knowledge.warファイルの作成方法
 `cmk/v1-dev`ブランチにソースをコミットすると、CircleCIでwarファイルが作成されます。
