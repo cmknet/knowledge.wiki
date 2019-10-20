@@ -1,4 +1,4 @@
-Knowledgeの修正方法や、デプロイ方法についてまとめています。
+CMK用にForkしたKnowledgeの修正方法等についてまとめています。
 
 ## 開発環境
 * [Pleiades All in One 4.7](https://mergedoc.osdn.jp/) 
