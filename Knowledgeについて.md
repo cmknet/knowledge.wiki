@@ -4,10 +4,10 @@ CMK用にForkしたKnowledgeの修正方法等についてまとめています�
 * [Pleiades All in One 4.7](https://mergedoc.osdn.jp/) 
 * JDK 8
 * Tomcat 8
-* [Git for Windows](https://gitforwindows.org/)<br>
+* [Git for Windows](https://gitforwindows.org/)
 * [TortoiseGit](https://tortoisegit.org/)
 
-※Gitクライアントについては、利用できるものであればなんでも良いです
+※Gitクライアントについては、利用できるものであればなんでも良いです<br>
 ※JDK 11はおそらく動作しません。必ず、JDK 8を利用してください。
 
 ## 開発環境の構築方法
