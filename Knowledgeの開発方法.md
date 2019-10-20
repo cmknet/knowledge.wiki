@@ -1,4 +1,6 @@
-CMK用にForkしたKnowledgeの開発環境構築方法や修正方法等についてまとめています。
+CMKナレッジは、knowledgeをforkして開発しています。
+
+Knowledgeの開発環境構築方法や修正方法等についてまとめています。
 
 ## 開発環境
 * [Pleiades All in One 4.7](https://mergedoc.osdn.jp/) 
