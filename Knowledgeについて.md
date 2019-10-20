@@ -22,14 +22,25 @@ Knowledgeの修正方法や、デプロイ方法についてまとめていま�
 Forkしたknowledgeは、`cmk/v1-dev`ブランチで開発します。
 
 1. 任意のフォルダにknowledgeをcloneします。
-    `git clone https://github.com/cmknet/knowledge.git`
+    ```
+    git clone https://github.com/cmknet/knowledge.git
+    ```
 2. knowledgeを`cmk/v1-dev`ブランチに切り替えます。
-    `git checkout cmk/v1-dev`
+    ```
+    cd knowledge
+    git checkout cmk/v1-dev
+    ```
 2. Eclipseを起動し、プロジェクトを`Mavenプロジェクト`としてインポートします。
 
 ## knowledgeのローカル起動方法
 
-Eclipse
+1. Eclipseの`サーバ`ビューから、Tomcat8サーバを新規作成、knowledgeを追加
+    ```
+    サーバビューで右クリック -> 「新規」を選択 -> Tomcat v8.0サーバを選択して「次へ」。
+    knowledgeを追加して、完了する。
+    ```
+2. Tomcat8サーバを選択して、開始する。
+3. http://localhost:8080/knowledge にアクセスする。
 
 ## knowledgeの修正方法
 
@@ -37,3 +48,18 @@ knowledgeは、GitHubを利用して開発します。
 
 * knowledgeを修正する場合はissueを起票して修正してください。
     * 修正する場合は、
+
+## knowledge.warファイルの作成方法
+`cmk/v1-dev`ブランチにソースをコミットすると、CircleCIでwarファイルが作成されます。
+
+[CircleCI](https://circleci.com/gh/cmknet/workflows/knowledge)にアクセスして、各ジョブのArtifactsからダウンロードしてください。
+
+## knowledgeのリリース方法
+knowledgeをリリースる場合、GitHubのリリース機能を利用します。
+
+[Releases](https://github.com/cmknet/knowledge/releases)にアクセスして、`Draft a new release`ボタンからリリースしてください。
+
+リリースすると、CircleCIのジョブが起動して、ビルドが完了するとknowledge.warがリリースページにアップされます。
+
+
+
