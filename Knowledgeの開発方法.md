@@ -60,7 +60,7 @@ knowledgeは、GitHubを利用して開発します。
 [CircleCI](https://circleci.com/gh/cmknet/workflows/knowledge)にアクセスして、各ジョブのArtifactsからダウンロードしてください。
 
 ## knowledgeのリリース方法
-knowledgeをリリースる場合、GitHubのリリース機能を利用します。
+knowledgeをリリースする場合、GitHubのリリース機能を利用します。
 
 [Releases](https://github.com/cmknet/knowledge/releases)にアクセスして、`Draft a new release`ボタンからリリースしてください。
 
