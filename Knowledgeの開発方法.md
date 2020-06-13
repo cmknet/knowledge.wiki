@@ -9,8 +9,9 @@ Knowledgeの開発環境構築方法や修正方法等についてまとめて�
 * [Git for Windows](https://gitforwindows.org/)
 * [TortoiseGit](https://tortoisegit.org/)
 
-※Gitクライアントについては、利用できるものであればなんでも良いです<br>
-※JDK 11はおそらく動作しません。必ず、JDK 8を利用してください。
+※Gitクライアントについては、利用できるものであればなんでも良いです  
+※JDK 11は動作しません。必ず、JDK 8を利用してください。  
+※Eclipseは、基本的に最新でも動作します。
 
 ## 開発環境の構築方法
 
@@ -18,6 +19,8 @@ Knowledgeの開発環境構築方法や修正方法等についてまとめて�
 
 1. [Pleiades All in One 4.7](https://mergedoc.osdn.jp/)をダウンロードして展開します。
     * JDK 8, Tomcatも展開されます。
+
+※最新の`Pleiades All in One`をダウンロードしても問題ありません。
 
 ## knowledgeのインポート方法
 
