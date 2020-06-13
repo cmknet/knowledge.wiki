@@ -65,6 +65,7 @@ knowledgeをリリースる場合、GitHubのリリース機能を利用しま�
 [Releases](https://github.com/cmknet/knowledge/releases)にアクセスして、`Draft a new release`ボタンからリリースしてください。
 
 リリースすると、CircleCIのジョブが起動して、ビルドが完了するとknowledge.warがリリースページにアップされます。
+ダウンロードして利用してください。
 
 ## knowledgeのデプロイ方法
 
