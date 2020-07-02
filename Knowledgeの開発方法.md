@@ -26,8 +26,9 @@ Knowledgeの開発環境構築方法や修正方法等についてまとめて�
 
 Forkしたknowledgeは、`cmk/v1-dev`ブランチで開発します。
 
-1. 任意のフォルダにknowledgeをcloneします。
-    ```
+1. 任意のフォルダ(例：D:¥Repository)にknowledgeをcloneします。
+    ```bat
+    cd /D D:¥Repository
     git clone https://github.com/cmknet/knowledge.git
     ```
 2. knowledgeを`cmk/v1-dev`ブランチに切り替えます。
@@ -35,11 +36,16 @@ Forkしたknowledgeは、`cmk/v1-dev`ブランチで開発します。
     cd knowledge
     git checkout cmk/v1-dev
     ```
-2. Eclipseを起動し、プロジェクトを`Mavenプロジェクト`としてインポートします。
+3. Eclipseを起動し、プロジェクトを`Mavenプロジェクト`としてインポートします。
+    1. Eclipse1のメニューから、`ファイル` ->  `インポート`を選択する。
+    2. `Maven` -> `既存Mavenプロジェクト`を選択して次へを選択する。
+    3. `ルート・ディレクトリ`で、knowledgeのディレクトリを参照して、完了を選択する。
+    4. プロジェクト・エクスプローラにknowledgeが表示されることを確認する。
 
 ## knowledgeのローカル起動方法
 
-1. Eclipseの`サーバ`ビューから、Tomcat8サーバを新規作成、knowledgeを追加
+1. 画面右上の表示から、`JavaEE`パースペクティブを選択して切り替える。
+2. Eclipseの`サーバ`ビューから、Tomcat8サーバを新規作成、knowledgeを追加
     ```
     サーバビューで右クリック -> 「新規」を選択 -> Tomcat v8.0サーバを選択して「次へ」。
     knowledgeを追加して、完了する。
