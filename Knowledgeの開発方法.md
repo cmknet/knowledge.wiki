@@ -15,6 +15,7 @@ Knowledgeの開発環境構築方法や修正方法等についてまとめて�
 
 ## 開発環境の構築方法
 
+### 1. Pleiades All in Oneのダウンロード・展開
 開発環境の構築は、`Pleiades All in One`をダウンロードして展開するだけです。
 
 1. [Pleiades All in One 4.7](https://mergedoc.osdn.jp/)をダウンロードして展開します。
@@ -22,9 +23,8 @@ Knowledgeの開発環境構築方法や修正方法等についてまとめて�
 
 ※最新の`Pleiades All in One`をダウンロードしても問題ありません。
 
-## knowledgeのインポート方法
-
-Forkしたknowledgeは、`cmk/v1-dev`ブランチで開発します。
+### 2. knowledgeリポジトリのclone
+cmknet/knowledgeをclone後、`cmk/v1-dev`ブランチに切り替えます。
 
 1. 任意のフォルダ(例：D:¥Repository)にknowledgeをcloneします。
     ```bat
@@ -36,17 +36,24 @@ Forkしたknowledgeは、`cmk/v1-dev`ブランチで開発します。
     cd knowledge
     git checkout cmk/v1-dev
     ```
-3. Eclipseを起動し、プロジェクトを`Mavenプロジェクト`としてインポートします。
+
+### 3. Mavenプロジェクトのインポート
+knowledgeをMavenプロジェクトとしてインポートします。
+
+1. Eclipseを起動し、プロジェクトを`Mavenプロジェクト`としてインポートします。
     1. Eclipse1のメニューから、`ファイル` ->  `インポート`を選択します。
     2. `Maven` -> `既存Mavenプロジェクト`を選択して次へを選択します。
     3. `ルート・ディレクトリ`で、knowledgeのディレクトリを参照して、完了を選択します。
     4. プロジェクト・エクスプローラにknowledgeが表示されることを確認します。
 
-4. プロジェクトを選択し、メニューの`プロジェクト` -> `クリーン`でビルドする。
+### 4. Mavenプロジェクトのビルド
+knowledgeをビルドできるか確認します。
+
+1. プロジェクトを選択し、メニューの`プロジェクト` -> `クリーン`でビルドする。
     1. ビルドが正常終了することを確認する。
     2. node_modulesなどのダウンロード等、ビルドに時間が掛かります。(特に初回)
 
-### knowledgeがMavenビルドエラーになる場合
+### 5. knowledgeがMavenビルドエラーになる場合
 
 ビルドエラーになる場合、いくつか理由が考えられます。
 以下を確認してください。
@@ -54,8 +61,6 @@ Forkしたknowledgeは、`cmk/v1-dev`ブランチで開発します。
 * ネットワーク内にプロキシサーバがある場合、プロキシの設定をしないとエラーになります。
   以下の記事を参考にして下さい。
     * [参考：Mavenが会社のプロキシに阻まれて動かないとき](https://qiita.com/shibafu/items/6a9e35ce7a681b8e676f)
-
-* 
 
 ## knowledgeのローカル起動方法
 
