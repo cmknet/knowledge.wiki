@@ -1,6 +1,6 @@
 Knowledgeの実装や仕組みについて解説します。
 
-## リクエストの処理の流れ
+## リクエスト処理の流れ
 
 ![knowledge_control](./img/knowledge_control.png)
 
