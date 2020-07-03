@@ -67,10 +67,10 @@ knowledgeをビルドできるか確認します。
 1. 画面右上の表示から、`JavaEE`パースペクティブを選択して切り替える。
 2. Eclipseの`サーバ`ビューから、Tomcat8サーバを新規作成、knowledgeを追加
     1. サーバビューで右クリック -> `新規`を選択する。
-    2. Tomcat v8.0サーバを選択して`次へ`を選択する。
+    2. Tomcat v8.0サーバを選択して`次へ`を選択する。  
     ![tomcat_new1](./img/tomcat_new1.png)  
 
-    3. knowledgeを追加して、完了を選択する。
+    3. knowledgeを追加して、完了を選択する。  
     ![tomcat_new2](./img/tomcat_new2.png)
 
 2. Tomcat8サーバを選択して、開始する。
