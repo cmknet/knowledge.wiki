@@ -1,1 +1,3 @@
-Welcome to the knowledge wiki!
+knowledgeのwikiです。
+
+1. [[Knowledgeの開発方法]]
